@@ -112,11 +112,39 @@ const projects = [
     tags: ['Conversational Films'],
     description: 'Sometimes you just need the right partner to help get your voice out there. Our podcast production service is built to handle exactly that. A dedicated content producer helps structure your episodes. Then, our technical crew steps in to record everything cleanly. Finally, our editors shape the raw audio and video into a polished package ready for the world.',
     year: '2025',
-    available: false,
+    available: true,
     videoId: 'hod/hypercuts/PODCASTS.mp4',
     imageSrc: 'https://res.cloudinary.com/drmwtarrs/image/upload/w_1600,f_auto,q_auto/hod/thumbnails/PODCASTS.png',
     assetLabel: '[ Podcasts — Key Art ]',
     youtubeUrl: 'https://youtu.be/tXIwwiZ4I7k?si=7sd36272V33jAmLa',
+    bgGradient: 'linear-gradient(160deg, #10100f 0%, #1a1a18 45%, #0c0c0b 100%)',
+    accentRgb: '180, 180, 170',
+  },
+  {
+    id: 7,
+    title: 'Logo Reveal — International University Sports Federation',
+    tags: ['Advertisement'],
+    description: 'The brief was simple: build intrigue and reveal the logo. We knew nothing captures attention quite like raw human awe. Using genuine expressions as our foundation, we designed a sequence where the core elements of the logo tear across the cityscape, assembling only at the very climax. From the first conceptual sketch to the final frame of animation, we delivered a launch that made people look up.',
+    year: '2026',
+    available: true,
+    videoId: 'hod/hypercuts/FISU_LOGO_REVEAL.mp4',
+    imageSrc: 'https://res.cloudinary.com/drmwtarrs/image/upload/w_1600,f_auto,q_auto/hod/thumbnails/FISU_LOGO_REVEAL.png',
+    assetLabel: '[ Logo Reveal — International University Sports Federation — Key Art ]',
+    youtubeUrl: 'https://www.instagram.com/reel/DZzuNytkYdO/?utm_source=ig_web_button_share_sheet',
+    bgGradient: 'linear-gradient(160deg, #10100f 0%, #1a1a18 45%, #0c0c0b 100%)',
+    accentRgb: '180, 180, 170',
+  },
+  {
+    id: 8,
+    title: 'Doing Business with India',
+    tags: ['Documentary, Experience Film'],
+    description: 'When 25+ students from the University of Ludwigshafen, Germany, arrived for a 15-day deep dive into Indian business, we did not want to shoot a standard corporate recap. We wanted to tell their story from the inside. Our approach was total immersion: we embedded a two-person crew directly with the delegation. We spent time bonding with them, understanding their journey, and only once that trust was built did we point the cameras. The result is a genuine, human-centric documentary film designed to inspire future cross-cultural programs.',
+    year: '2025',
+    available: true,
+    videoId: 'hod/hypercuts/DOING_BUSINESS_WITH_INDIA.mp4',
+    imageSrc: 'https://res.cloudinary.com/drmwtarrs/image/upload/w_1600,f_auto,q_auto/hod/thumbnails/DOING_BUSINESS_WITH_INDIA.png',
+    assetLabel: '[ Doing Business with India — Key Art ]',
+    youtubeUrl: 'https://www.youtube.com/watch?v=OjnIk71b2yc',
     bgGradient: 'linear-gradient(160deg, #10100f 0%, #1a1a18 45%, #0c0c0b 100%)',
     accentRgb: '180, 180, 170',
   },
@@ -566,11 +594,10 @@ function MobileCard({ project }) {
 }
 
 export default function FeaturedWork() {
-  const rows = [
-    projects.slice(0, 2),
-    projects.slice(2, 4),
-    projects.slice(4, 6),
-  ]
+  const rows = []
+  for (let i = 0; i < projects.length; i += 2) {
+    rows.push(projects.slice(i, i + 2))
+  }
 
   return (
     <section
