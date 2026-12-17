@@ -73,7 +73,7 @@ export function ProjectCard({ project, isHovered, onMouseEnter, onMouseLeave }) 
         href={project.youtubeUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label={`Watch ${project.title} on YouTube`}
+        aria-label={`Watch ${project.title}`}
         style={{ display: 'block', position: 'relative', width: '100%', height: '100%' }}
       >
 
@@ -301,7 +301,7 @@ export function MobileCard({ project }) {
         href={project.youtubeUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label={`Watch ${project.title} on YouTube`}
+        aria-label={`Watch ${project.title}`}
         style={{
           display: 'block',
           borderRadius: '10px',

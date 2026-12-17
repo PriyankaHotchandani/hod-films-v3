@@ -5,8 +5,11 @@ import Link from 'next/link'
 import { projects } from '../data/projects'
 import { SquareRow, MobileCard } from './ProjectCards'
 
-// Home page shows only the first 4 projects; the rest live on /films.
-const FEATURED_COUNT = 4
+// Home page shows a curated, diverse set rather than the newest four.
+// The One8 × FISU jersey reveal leads, followed by original flagship work
+// (Sahir library walkthrough, the hospital film, the Take Two docu-series).
+// The full catalogue — newest first — lives on /films.
+const FEATURED_IDS = [11, 1, 2, 3]
 
 function SectionHeader() {
   const ref = useRef(null)
@@ -133,7 +136,9 @@ function ViewAllButton() {
 }
 
 export default function FeaturedWork() {
-  const featured = projects.slice(0, FEATURED_COUNT)
+  const featured = FEATURED_IDS
+    .map((id) => projects.find((p) => p.id === id))
+    .filter(Boolean)
 
   const rows = []
   for (let i = 0; i < featured.length; i += 2) {
