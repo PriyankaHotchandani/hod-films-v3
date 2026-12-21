@@ -173,8 +173,9 @@ function TeamCard({ member, index }) {
         style={{
           borderRadius: '4px',
           minHeight: '420px',
-          aspectRatio: '3 / 4', // Enforces the portrait format 
-          background: '#0a0a0a',
+          aspectRatio: '3 / 4', // Enforces the portrait format
+          background: 'var(--hod-mid)',
+          boxShadow: '0 12px 32px rgba(0,0,0,0.14)',
           cursor: 'crosshair',
         }}
         onMouseEnter={() => setHovered(true)}
@@ -185,8 +186,8 @@ function TeamCard({ member, index }) {
           className="absolute inset-0 z-0"
           animate={{
             filter: hovered
-              ? 'grayscale(0%) contrast(1.05) brightness(0.82)'
-              : 'grayscale(100%) contrast(1.2) brightness(0.75)',
+              ? 'grayscale(0%) contrast(1.02) brightness(1)'
+              : 'grayscale(100%) contrast(1.05) brightness(0.95)',
           }}
           transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
         >
@@ -335,9 +336,9 @@ function SprocketStrip({ side = 'left' }) {
       style={{
         [side]: 0,
         width: '28px',
-        background: '#0a0a0a',
-        borderRight: side === 'left' ? '1px solid rgba(255,255,255,0.06)' : 'none',
-        borderLeft: side === 'right' ? '1px solid rgba(255,255,255,0.06)' : 'none',
+        background: 'transparent',
+        borderRight: side === 'left' ? '1px solid rgba(10,10,10,0.08)' : 'none',
+        borderLeft: side === 'right' ? '1px solid rgba(10,10,10,0.08)' : 'none',
         paddingTop: '12px',
         overflowY: 'hidden',
       }}
@@ -349,7 +350,7 @@ function SprocketStrip({ side = 'left' }) {
             width: '10px',
             height: '14px',
             borderRadius: '2px',
-            background: 'rgba(255,255,255,0.08)',
+            background: 'rgba(10,10,10,0.08)',
             margin: '6px auto',
             flexShrink: 0,
           }}
@@ -363,8 +364,8 @@ export default function TeamSection() {
   return (
     <section
       id="team"
-      className="relative bg-hod-black py-28 px-12 md:px-20 lg:px-28 overflow-hidden"
-      style={{ backgroundColor: '#080808' }}
+      className="relative py-28 px-12 md:px-20 lg:px-28 overflow-hidden"
+      style={{ backgroundColor: 'var(--hod-black)' }}
     >
       <style dangerouslySetInnerHTML={{
         __html: `
@@ -413,7 +414,7 @@ export default function TeamSection() {
                 fontFamily: "'Courier Prime', 'Courier New', monospace",
                 fontSize: '0.65rem',
                 letterSpacing: '0.22em',
-                color: 'rgba(255,255,255,0.35)',
+                color: 'var(--hod-silver)',
                 textTransform: 'uppercase',
                 marginBottom: '18px',
               }}
@@ -426,7 +427,7 @@ export default function TeamSection() {
                 fontSize: 'clamp(3rem, 7vw, 6rem)',
                 letterSpacing: '0.03em',
                 lineHeight: 0.95,
-                color: '#f5f5f0',
+                color: 'var(--hod-white)',
                 margin: 0,
               }}
             >

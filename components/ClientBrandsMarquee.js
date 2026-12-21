@@ -8,7 +8,7 @@ const CLIENT_BRANDS = [
   { id: 2,  name: "Client 1",  logo: "https://res.cloudinary.com/drmwtarrs/image/upload/f_auto,q_auto/hod/logos/AASHIANA_ESTATE.png" },
   { id: 3,  name: "Client 2",  logo: "https://res.cloudinary.com/drmwtarrs/image/upload/f_auto,q_auto/hod/logos/EARTHBOURN.png" },
   { id: 4,  name: "Client 8",  logo: "https://res.cloudinary.com/drmwtarrs/image/upload/f_auto,q_auto/hod/logos/KJSIM.png" },
-  { id: 5,  name: "Client 3",  logo: "https://res.cloudinary.com/drmwtarrs/image/upload/f_auto,q_auto/hod/logos/FG.png" },
+  { id: 5,  name: "FG",        logo: "https://res.cloudinary.com/drmwtarrs/image/upload/f_auto,q_auto/hod/logos/FG" },
   { id: 6,  name: "Client 4",  logo: "https://res.cloudinary.com/drmwtarrs/image/upload/f_auto,q_auto/hod/logos/GODREJ_AGROVET.png" },
   { id: 7,  name: "Client 12", logo: "https://res.cloudinary.com/drmwtarrs/image/upload/f_auto,q_auto/hod/logos/SSA.png" },
   { id: 8,  name: "Client 6",  logo: "https://res.cloudinary.com/drmwtarrs/image/upload/f_auto,q_auto/hod/logos/INKA.png" },
@@ -17,6 +17,10 @@ const CLIENT_BRANDS = [
   { id: 11, name: "Client 9",  logo: "https://res.cloudinary.com/drmwtarrs/image/upload/f_auto,q_auto/hod/logos/PARKSONS.png" },
   { id: 13, name: "Client 13", logo: "https://res.cloudinary.com/drmwtarrs/image/upload/f_auto,q_auto/hod/logos/SVU.png" },
   { id: 12, name: "Client 10", logo: "https://res.cloudinary.com/drmwtarrs/image/upload/f_auto,q_auto/hod/logos/Phoenix_Insurance.png" },
+  { id: 14, name: "BNI",       logo: "https://res.cloudinary.com/drmwtarrs/image/upload/f_auto,q_auto/BNI_ec1enq" },
+  { id: 15, name: "One8",      logo: "https://res.cloudinary.com/drmwtarrs/image/upload/f_auto,q_auto/id28ZvMkWh_logos_ynbvqk" },
+  { id: 16, name: "Star Plus", logo: "https://res.cloudinary.com/drmwtarrs/image/upload/f_auto,q_auto/star_plus_jzdt90" },
+  { id: 17, name: "FISU",      logo: "https://res.cloudinary.com/drmwtarrs/image/upload/f_auto,q_auto/fisu_logo1_tnv6df" },
 ];
 
 function MarqueeTrack({ brands, speed = 38 }) {
