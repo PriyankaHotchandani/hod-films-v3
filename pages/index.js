@@ -2,6 +2,7 @@ import Head from 'next/head'
 import Navigation from '../components/Navigation'
 import HeroSection from '../components/HeroSection'
 import FeaturedWork from '../components/FeaturedWork'
+import BehindTheWork from '../components/BehindTheWork'
 import Testimonials from '../components/Testimonials'
 import TeamSection from '../components/TeamSection'
 import ContactCTA from '../components/ContactCTA'
@@ -35,6 +36,8 @@ export default function Home() {
         <Testimonials />
 
         <FeaturedWork />
+
+        <BehindTheWork />
 
         <TeamSection />
 

@@ -1,6 +1,7 @@
 'use client'
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
+import Link from 'next/link'
 
 export default function Navigation() {
   const [scrolled, setScrolled] = useState(false)
@@ -16,11 +17,16 @@ export default function Navigation() {
     { label: 'Brands', href: '#brands' },
     { label: 'Testimonials', href: '#testimonials' },
     { label: 'Work', href: '#work' },
+    { label: 'Behind the Work', href: '/behind-the-work' },
     { label: 'Team', href: '#team' },
     { label: 'Contact', href: '#contact' },
   ]
 
   const handleNavClick = (e, targetId) => {
+    if (!targetId.startsWith('#')) {
+      setMenuOpen(false);
+      return;
+    }
     e.preventDefault();
     const element = document.querySelector(targetId);
     if (element) {
@@ -67,9 +73,8 @@ export default function Navigation() {
             </span>
           </button>
 
-          {/* Logo — center */}
-          <a
-            href="#"
+          <Link
+            href="/"
             className="absolute left-1/2 -translate-x-1/2 flex flex-col items-center leading-none no-select"
             onClick={() => setMenuOpen(false)}
           >
@@ -82,7 +87,7 @@ export default function Navigation() {
             <span className="section-label text-white/60" style={{ letterSpacing: '0.4em', fontSize: '0.5rem', marginTop: '2px' }}>
               FILMS
             </span>
-          </a>
+          </Link>
 
           {/* Right: nav links */}
           <div className="hidden md:flex items-center gap-8">
