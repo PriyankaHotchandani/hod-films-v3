@@ -1,9 +1,5 @@
-// Shared project data — consumed by the home "Featured Work" section
-// (first 4 only) and the full /films page (all of them).
+
 export const projects = [
-  // ───────── FISU 2026 & One8 (newest) ─────────
-  // Instagram-only films — no Cloudinary thumbnail/video yet, so these render
-  // as gradient placeholder cards. Add imageSrc / videoId once assets exist.
   {
     id: 9,
     title: 'FISU 2026: After Movie',
@@ -12,8 +8,6 @@ export const projects = [
     year: '2026',
     available: true,
     videoId: 'hod/hypercuts/FISU_AFTERMOVIE',
-    // ?v token busts browser / Next image-optimizer cache after a Cloudinary re-upload
-    // under the same public ID. Bump the date if the asset is replaced again.
     imageSrc: 'https://res.cloudinary.com/drmwtarrs/image/upload/w_1600,f_auto,q_auto/FISU_AFTERMOVIE_THUMB?v=20261222',
     assetLabel: '[ FISU 2026: After Movie — Key Art ]',
     youtubeUrl: 'https://www.instagram.com/reel/DfG9tvLgAg1/',
