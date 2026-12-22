@@ -5,7 +5,6 @@ import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
 import Navigation from '../components/Navigation'
 import Footer from '../components/Footer'
-import ContactCTA from '../components/ContactCTA'
 import { projects } from '../data/projects'
 import { SquareRow, MobileCard } from '../components/ProjectCards'
 
@@ -153,8 +152,6 @@ export default function Films() {
             }
           `}</style>
         </section>
-
-        <ContactCTA />
       </main>
 
       <Footer />

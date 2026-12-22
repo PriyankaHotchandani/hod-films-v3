@@ -14,23 +14,26 @@ export default function Navigation() {
   }, [])
 
   const navLinks = [
-    { label: 'Brands', href: '#brands' },
-    { label: 'Testimonials', href: '#testimonials' },
-    { label: 'Work', href: '#work' },
+    { label: 'Brands', href: '/#brands' },
+    { label: 'Work', href: '/#work' },
     { label: 'Behind the Work', href: '/behind-the-work' },
-    { label: 'Team', href: '#team' },
-    { label: 'Contact', href: '#contact' },
+    { label: 'Testimonials', href: '/#testimonials' },
+    { label: 'Team', href: '/team' },
+    { label: 'Contact', href: '/contact' },
   ]
 
-  const handleNavClick = (e, targetId) => {
-    if (!targetId.startsWith('#')) {
-      setMenuOpen(false);
-      return;
-    }
-    e.preventDefault();
-    const element = document.querySelector(targetId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
+  const handleNavClick = (e, href) => {
+    // Links that point at a home section (contain a #): smooth-scroll when that
+    // section exists on the current page, otherwise let the browser navigate
+    // (e.g. "/#work" loads the home page and jumps to the section).
+    const hashIndex = href.indexOf('#');
+    if (hashIndex !== -1) {
+      const hash = href.slice(hashIndex);
+      const element = typeof document !== 'undefined' ? document.querySelector(hash) : null;
+      if (element) {
+        e.preventDefault();
+        element.scrollIntoView({ behavior: 'smooth' });
+      }
     }
     setMenuOpen(false);
   };

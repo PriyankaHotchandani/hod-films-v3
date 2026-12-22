@@ -4,8 +4,6 @@ import HeroSection from '../components/HeroSection'
 import FeaturedWork from '../components/FeaturedWork'
 import BehindTheWork from '../components/BehindTheWork'
 import Testimonials from '../components/Testimonials'
-import TeamSection from '../components/TeamSection'
-import ContactCTA from '../components/ContactCTA'
 import Footer from '../components/Footer'
 import ClientBrandsMarquee from '../components/ClientBrandsMarquee'
 
@@ -33,15 +31,12 @@ export default function Home() {
 
         <ClientBrandsMarquee />
 
-        <Testimonials />
-
         <FeaturedWork />
 
         <BehindTheWork />
 
-        <TeamSection />
-
-        <ContactCTA />
+        {/* Testimonials sit last, right after the case studies */}
+        <Testimonials />
       </main>
 
       {/* Footer */}

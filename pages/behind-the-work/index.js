@@ -5,7 +5,6 @@ import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
 import Navigation from '../../components/Navigation'
 import Footer from '../../components/Footer'
-import ContactCTA from '../../components/ContactCTA'
 import CaseStudyCard from '../../components/CaseStudyCard'
 import CaseStudyFeature from '../../components/CaseStudyFeature'
 import { caseStudies } from '../../data/caseStudies'
@@ -149,8 +148,6 @@ export default function BehindTheWorkIndex() {
             }
           `}</style>
         </section>
-
-        <ContactCTA />
       </main>
 
       <Footer />

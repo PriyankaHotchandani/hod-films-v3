@@ -2,7 +2,14 @@
 
 export default function Footer() {
   return (
-    <footer className="bg-hod-black border-t border-black/5 py-10 px-8 md:px-16 lg:px-20 overflow-hidden">
+    <footer
+      className="py-10 px-8 md:px-16 lg:px-20 overflow-hidden"
+      style={{
+        background: 'var(--hod-mid)',
+        borderTop: '1px solid rgba(10,10,10,0.12)',
+        boxShadow: 'inset 0 14px 22px -16px rgba(10,10,10,0.22)',
+      }}
+    >
       <div className="max-w-7xl mx-auto flex flex-col items-center text-center">
 
         {/* Logo / Brand */}
