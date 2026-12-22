@@ -182,7 +182,7 @@ export default function ContactCTA() {
     <section
       id="contact"
       style={{
-        background: '#0a0a0a',
+        background: '#054523',
         minHeight: '100vh',
         display: 'flex',
         flexDirection: 'column',
@@ -251,7 +251,7 @@ export default function ContactCTA() {
           >
             Let's Talk
             <br />
-            <span style={{ color: 'rgba(245,245,240,0.22)' }}>Film.</span>
+            <span style={{ color: '#B79360' }}>Film.</span>
           </h2>
         </FadeUp>
 
