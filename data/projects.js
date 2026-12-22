@@ -12,7 +12,9 @@ export const projects = [
     year: '2026',
     available: true,
     videoId: 'hod/hypercuts/FISU_AFTERMOVIE',
-    imageSrc: 'https://res.cloudinary.com/drmwtarrs/image/upload/w_1600,f_auto,q_auto/FISU_AFTERMOVIE_THUMB',
+    // ?v token busts browser / Next image-optimizer cache after a Cloudinary re-upload
+    // under the same public ID. Bump the date if the asset is replaced again.
+    imageSrc: 'https://res.cloudinary.com/drmwtarrs/image/upload/w_1600,f_auto,q_auto/FISU_AFTERMOVIE_THUMB?v=20261222',
     assetLabel: '[ FISU 2026: After Movie — Key Art ]',
     youtubeUrl: 'https://www.instagram.com/reel/DfG9tvLgAg1/',
     bgGradient: 'linear-gradient(160deg, #0d1b2e 0%, #1b2d4a 45%, #0a1018 100%)',
